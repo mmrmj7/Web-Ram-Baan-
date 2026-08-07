@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ram Baan Solar | Powering Your Future with Solar Energy</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        solarGold: '#f59e0b',
+                        solarDark: '#0f172a',
+                        solarBlue: '#1e3a8a',
+                        solarGreen: '#16a34a'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(42, 35, 15, 0.95) 0%, rgba(30, 58, 138, 0.9) 100%);
+        }
+        /* Advanced Sliding & Fading Animation for Slideshow */
+        .mySlides {
+            display: none;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease-in-out;
+        }
+        .mySlides.active-slide {
+            display: block;
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Top Bar -->
+    <div class="bg-amber-500 text-slate-950 text-xs sm:text-sm py-2 px-4 font-semibold">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4">
+                <span><i class="fa-solid fa-phone-volume mr-1"></i> +91 805-807-3995</span>
+                <span><i class="fa-solid fa-envelope mr-1"></i> rambaansolar@gmail.com</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <span class="bg-slate-900 text-white px-2.5 py-0.5 rounded-full text-xs">🌞 Govt. Subsidy Available</span>
+                <span>⚡ Zero Electricity Bills</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <img src="LOGO RBS.jpg" alt="Ram Baan Solar Solutions Logo" class="h-16 w-16 object-contain rounded-xl shadow-md border-2 border-amber-400 bg-white p-0.5">
+                <div>
+                    <span class="text-xl sm:text-2xl font-extrabold text-blue-900 tracking-tight block leading-none">RAM BAAN</span>
+                    <span class="text-xs font-bold text-amber-600 tracking-widest uppercase">Solar Solutions</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center space-x-6 font-medium text-slate-700">
+                <a href="#home" class="hover:text-amber-600 transition">Home</a>
+                <a href="#importance" class="hover:text-amber-600 transition">Why Solar</a>
+                <a href="#benefits" class="hover:text-amber-600 transition">Govt Subsidy</a>
+                <a href="#team" class="hover:text-amber-600 transition">Our Team</a>
+                <a href="#contact" class="hover:text-amber-600 transition">Contact Us</a>
+                <a href="#complaint" class="hover:text-amber-600 transition text-red-600 font-semibold">Complaint Desk</a>
+                <a href="#reviews" class="hover:text-amber-600 transition">Reviews</a>
+            </div>
+            <div>
+                <a href="https://wa.me/918058073995?text=Hello%20Ram%20Baan%20Solar%20Solutions,%20I%20want%20to%20know%20more%20about%20solar%20installation%20and%20subsidy." target="_blank" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2.5 rounded-xl font-semibold shadow-lg transition flex items-center gap-2 text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Animated Slideshow -->
+    <header id="home" class="relative hero-gradient text-white py-20 lg:py-28 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#f59e0b_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-500/40 text-amber-400 px-3.5 py-1.5 rounded-full text-xs font-semibold mb-6">
+                    <i class="fa-solid fa-bolt"></i> India's Trusted Solar Partner
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                    Turning Rooftops into  <span class="text-amber-400">Personal Power  Plant </span>
+                </h1>
+                <p class="text-lg text-slate-300 mb-8 leading-relaxed">
+                    Say goodbye to heavy electricity bills! Embrace clean, renewable solar energy for your home and business with heavy government subsidies and expert installation by Ram Baan Solar Solutions.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#contact" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg transition flex items-center gap-2">
+                        <i class="fa-solid fa-paper-plane"></i> Get Free Quote
+                    </a>
+                    <a href="https://wa.me/918058073995?text=Hi,%20I%20want%20a%20free%20consultation%20for%20Solar%20installation." target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-4 rounded-xl shadow-lg transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Animated Slideshow Container -->
+            <div class="bg-white/10 p-6 rounded-3xl backdrop-blur-md border border-white/20 shadow-2xl text-center">
+                <div class="relative w-full h-80 overflow-hidden rounded-2xl shadow-xl border border-amber-400/40 bg-slate-900">
+                    <img src="C:\Users\pc\.vscode\VSCODE\solar 1.jpeg" class="mySlides active-slide" alt="Solar Plant 1">
+                    <img src="C:\Users\pc\.vscode\VSCODE\solar  2.png" class="mySlides" alt="Solar Plant 2">
+                    <img src="C:\Users\pc\.vscode\VSCODE\solar 3.png" class="mySlides" alt="Solar Plant 3">
+                </div>
+                <h3 class="text-xl font-bold text-white mt-4">Professional Rooftop Solar Plant Installation</h3>
+                <p class="text-slate-300 text-sm mt-1">High efficiency panels installed seamlessly by Ram Baan Solar Experts.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why Solar is Important -->
+    <section id="importance" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-wider text-sm">The Power of Sunshine</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">Why is Solar Important & How Does It Change Your Life?</h2>
+                <p class="text-slate-600">Switching to solar energy is not just an investment; it's a revolutionary lifestyle upgrade that secures your finances and protects the planet.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-amber-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-indian-rupee-sign"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Massive Bill Savings</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Electricity bills consume a major part of household budgets. With solar panels, cut your monthly bills by up to 90% or zero!</p>
+                </div>
+
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Energy Independence</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">No more worries about frequent power cuts or rising electricity tariffs. Enjoy uninterrupted clean power supply.</p>
+                </div>
+
+                <div class="bg-slate-50 p-8 rounded-2xl border border-slate-200 hover:shadow-xl transition group">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-2xl font-bold mb-6 group-hover:bg-green-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Eco-Friendly Future</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm">Solar power is 100% clean and renewable. Reduce carbon footprint and build a greener world for upcoming generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Government Benefits & Subsidy Section -->
+    <section id="benefits" class="py-20 bg-slate-900 text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-amber-400 font-bold uppercase tracking-wider text-sm">Government Schemes</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-6">₹ 78,000/- Subsidy <br> <span class="text-red-400">PM Surya Ghar Yojana </span> </br> </h2> </h2>
+                    <p class="text-slate-300 mb-6 leading-relaxed">
+                        The Government of India is heavily promoting rooftop solar installations through financial subsidies. Installing solar has never been this affordable!
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-amber-400 text-xl mt-1"></i>
+                            <div>
+                                <strong class="text-white block">Direct Subsidy Support</strong>
+                                <span class="text-slate-300 text-sm">Attractive central and state financial subsidies transferred directly to your bank account.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-amber-400 text-xl mt-1"></i>
+                            <div>
+                                <strong class="text-white block">Easy Financing Options</strong>
+                                <span class="text-slate-300 text-sm">Get Loans at lower intrest rates on rooftops installation form Govt. Bankes</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-3xl border border-slate-700 shadow-xl">
+                    <h3 class="text-2xl font-bold text-amber-400 mb-6 flex items-center gap-3">
+                        <i class="fa-solid fa-calculator"></i> Quick Subsidy Estimation
+                    </h3>
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Enter Average Monthly Electricity Bill (₹)</label>
+                            <input type="number" id="userBillInput" placeholder="e.g. 3000, 5000, 8000" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500">
+                        </div>
+                        <button onclick="calculateCustomSubsidy()" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold py-3.5 rounded-xl transition shadow-lg mt-2">
+                            Calculate Required kW & Subsidy
+                        </button>
+                        <div id="subsidyResult" class="hidden mt-6 p-4 bg-slate-900 rounded-xl border border-amber-500/30 text-center">
+                            <h4 id="calcOutputTitle" class="text-amber-400 font-bold text-lg mb-1"></h4>
+                            <p id="calcOutputDesc" class="text-xs text-slate-300"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Team Section -->
+    <section id="team" class="py-20 bg-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-600 font-bold uppercase tracking-wider text-sm">Professional Experts</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">Meet Our Solar Team</h2>
+                <p class="text-slate-600">Dedicated professionals committed to delivering top-notch solar installations and customer care.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Member 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-lg text-center group">
+                    <div class="w-28 h-28 bg-amber-100 text-amber-600 rounded-full mx-auto flex items-center justify-center text-4xl mb-4 border-4 border-amber-400 shadow">
+                        <div> <img src="C:\Users\pc\.vscode\VSCODE\LOGO RBS.jpg"> </div> 
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Mr. Ram Saini</h3>
+                    <p class="text-amber-600 font-semibold text-sm mb-2">Founder & Managing Director</p>
+                    <p class="text-slate-600 text-xs">Leading Ram Baan Solar with a vision to make clean and affordable solar energy accessible to every household.</p>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-lg text-center group">
+                    <div class="w-28 h-28 bg-blue-100 text-blue-600 rounded-full mx-auto flex items-center justify-center text-4xl mb-4 border-4 border-blue-400 shadow">
+                        <i class="fa-solid fa-solar-panel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Ms. Harshita Kanwar</h3>
+                    <p class="text-blue-600 font-semibold text-sm mb-2">Marketings</p>
+                    <p class="text-slate-600 text-xs">Expert in high-efficiency rooftop plant design, net-metering approvals, and regulatory compliance.</p>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-lg text-center group">
+                    <div class="w-28 h-28 bg-green-100 text-green-600 rounded-full mx-auto flex items-center justify-center text-4xl mb-4 border-4 border-green-400 shadow">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Amit Singh</h3>
+                    <p class="text-green-600 font-semibold text-sm mb-2">Customer Support & Operations</p>
+                    <p class="text-slate-600 text-xs">Manages client communications, subsidy paperwork assistance, and post-installation maintenance desk.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & WhatsApp Integration -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <div>
+                    <span class="text-amber-600 font-bold uppercase tracking-wider text-sm">Get In Touch</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2 mb-4">Request a Solar Consultation</h2>
+                    <p class="text-slate-600 mb-8">Fill out the form below. Your message will be sent directly to our WhatsApp number so our experts can assist you immediately!</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl font-bold">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">Call Us Anytime</span>
+                                <a href="tel:8058073995" class="text-lg font-bold text-slate-900 hover:text-amber-600">+91 805-807-3995</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center text-xl font-bold">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">WhatsApp Business</span>
+                                <a href="https://wa.me/918058073995" target="_blank" class="text-lg font-bold text-slate-900 hover:text-green-600">+91 805-807-3995</a>
+                            </div>
+                        </div>
+                         <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-black-100 text-black-600 rounded-xl flex items-center justify-center text-xl font-bold">
+                                <i class="fa-brands fa-x-twitter"></i>
+                                <img src="C:\Users\pc\.vscode\VSCODE\twitter logo X.png" alt="logo" class="w-10 h-10 rounded-2xl bg-slate-100 p-0 object-contain border-2 border-slate-200 shadow-2xl flex-shrink-0">
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">X</span>
+                                <a href="https://x.com/RAMBAANSOLAR" target="_blank" class="text-lg font-bold text-slate-900 hover:text-white-600">RAMBAANSOLAR</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                            <div class="w-12 h-12 bg-pink-100 text-pink-600 rounded-xl flex items-center justify-center text-xl font-bold">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs text-slate-500 block">Instagram</span>
+                                <a href="https://www.instagram.com/rambaansolar/" target="_blank" class="text-lg font-bold text-slate-900 hover:text-pink-600">RamBaanSolar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Form sending direct WhatsApp message -->
+                <div class="bg-slate-50 p-8 rounded-3xl border border-slate-200 shadow-xl">
+                    <h3 class="text-2xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-green-600"></i> Send Direct WhatsApp Request
+                    </h3>
+                    <form id="whatsappForm" onsubmit="sendToWhatsApp(event)" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">Your Full Name</label>
+                            <input type="text" id="clientName" required placeholder="Enter your name" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-amber-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">Phone Number</label>
+                            <input type="tel" id="clientPhone" required placeholder="Enter your phone number" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-amber-500">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">Monthly Electricity Bill</label>
+                            <select id="clientBill" class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-amber-500">
+                                <option value="Under ₹3,000">Under ₹3,000</option>
+                                <option value="₹3,000 - ₹5,000">₹3,000 - ₹5,000</option>
+                                <option value="₹5,000 - ₹10,000">₹5,000 - ₹10,000</option>
+                                <option value="₹10,000+">₹10,000+</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-1">Your Message / Requirements</label>
+                            <textarea id="clientMessage" rows="4" placeholder="I want to install solar at my home/office..." class="w-full bg-white border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-amber-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2 text-lg">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i> Send Request via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-400 font-bold uppercase tracking-wider text-sm">Customer Satisfaction</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">What Our Customers Say</h2>
+                <p class="text-slate-300">Your satisfaction is our growth! Read real reviews from our happy clients.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow">
+                    <div class="flex text-amber-400 mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-slate-300 text-sm mb-4">"Ram Baan Solar Solutions installed a 5 kW system at my home. My electricity bill is practically zero now! Excellent service."</p>
+                    <div class="font-bold text-white">- Mr. Sayar Chand</div>
+                    <div class="text-xs text-amber-400">Residential Solar Client</div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow">
+                    <div class="flex text-amber-400 mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-slate-300 text-sm mb-4">"They helped me get government subsidy smoothly without any hassle. Highly professional work and top quality."</p>
+                    <div class="font-bold text-white">- Vikram Singh</div>
+                    <div class="text-xs text-amber-400">Residential Solar Client</div>
+                </div>
+
+                <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 shadow">
+                    <div class="flex text-amber-400 mb-3"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p class="text-slate-300 text-sm mb-4">"Best solar provider! Quick response on WhatsApp and prompt installation. Highly recommended to everyone."</p>
+                    <div class="font-bold text-white">- Anita Choudhary</div>
+                    <div class="text-xs text-amber-400">Residential Client</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Complaint Registration Section -->
+    <section id="complaint" class="py-20 bg-slate-100 border-t border-slate-200">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-red-100">
+            <div class="text-center mb-8">
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Support Desk</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Register a Complaint / Issue</h2>
+                <p class="text-slate-600 text-sm mt-1">Facing any issue with your system or service? Fill out this form and it will be emailed directly to our support team.</p>
+            </div>
+
+            <form action="https://formspree.io/f/xdenoanr" method="POST" class="space-y-4">
+
+                <input type="hidden" name="_subject" value="New Complaint Registration">
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Your Name</label>
+                    <input type="text" id="compName" name="name" required placeholder="Enter your full name" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">Phone Number</label>
+                        <input type="tel" id="compPhone" name="phone" required placeholder="Enter mobile number" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">Installation ID / Invoice No (Optional)</label>
+                        <input type="text" id="compInvoice" name="invoice" placeholder="e.g. RBS-1024" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">Describe Your Issue</label>
+                    <textarea id="compIssue" name="issue" rows="4" required placeholder="Describe inverter error, panel issue or maintenance need..." class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-amber-600 hover:bg-red-700 text-white font-bold py-3.5 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-envelope-open-text"></i> Submit Complaint
+                </button>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+    <!-- Footer with Huge Logo, No Blank Space, and Clean Phone Number Format -->
+    <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
+            
+            <!-- Left: Huge Logo & Compact Layout to remove blank space -->
+            <div class="bg-slate-900 p-6 rounded-3xl border-2 border-amber-500/40 shadow-2xl flex flex-col sm:flex-row items-center gap-5 text-center sm:text-left">
+                <img src="LOGO RBS.jpg" alt="Ram Baan Solar Logo" class="w-40 h-40 rounded-2xl bg-white p-2 object-contain border-4 border-amber-400 shadow-2xl flex-shrink-0">
+                <div>
+                    <h4 class="text-white font-black text-3xl tracking-wider leading-none mb-1">RAM BAAN</h4>
+                    <span class="text-xs font-extrabold text-amber-400 tracking-widest uppercase block mb-2">Solar Solutions</span>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        High-efficiency rooftop solar installations and effortless government subsidy assistance.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Center: Quick Contact (Only numbers, no 'hotline' word) -->
+            <div class="text-center md:text-left">
+                <h4 class="text-white font-bold text-base mb-4 border-b border-slate-800 pb-2">Quick Contact</h4>
+                <p class="text-sm mb-2"><i class="fa-brands fa-whatsapp text-green-500 mr-2"></i> <a href="https://wa.me/918058073995" class="text-white font-semibold hover:underline">+91 805-807-3995</a></p>                
+                <p class="text-sm"><i class="fa-solid fa-envelope text-blue-400 mr-2"></i> <a href="https://mail.google.com/" class="text-white font-semibold hover:underline">rambaansolar@gmail.com</a></p></a></p>
+                <p class="text-sm mb-2"><i class="fa-brands fa-instagram text-pink-500 mr-2"></i> <a href="https://www.instagram.com/rambaansolar/" class="text-white font-semibold hover:underline">rambaansolar</a></p>                
+                <p class="text-sm mb-2"><i class="fa-brands fa-x-twitter text-black-500 mr-2"><img src="C:\Users\pc\.vscode\VSCODE\twitter logo.jpg" alt="logo" class="w-4 h-4 rounded-2xl bg-slate-100 p-0 object-contain border-2 border-slate-200 shadow-2xl flex-shrink-0"></i> <a href="https://x.com/RAMBAANSOLAR" class="text-white font-semibold hover:underline">RAMBAANSOLAR</a></p>
+            </div>
+
+            <!-- Right: Support / Quick Actions -->
+            <div class="text-center md:text-right">
+                <h4 class="text-white font-bold text-base mb-4 border-b border-slate-800 pb-2">Support & Help</h4>
+                <p class="text-xs text-slate-400 mb-4">Need help with your existing plant or facing technical errors?</p>
+                <a href="#complaint" class="bg-red-600 hover:bg-red-700 text-white font-bold px-5 py-2.5 rounded-xl text-xs inline-flex items-center gap-2 transition shadow">
+                    <i class="fa-solid fa-triangle-exclamation"></i> Go to Complaint Desk
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-slate-900 text-center text-xs text-slate-500">
+            &copy; 2026 Ram Baan Solar Solutions. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- JavaScript Interactivity -->
+    <script>
+        // Smooth Sliding & Fading Slideshow Script
+        let slideIndex = 0;
+        function carousel() {
+            let i;
+            let x = document.getElementsByClassName("mySlides");
+            if (x.length > 0) {
+                for (i = 0; i < x.length; i++) {
+                    x[i].classList.remove("active-slide");
+                }
+                slideIndex++;
+                if (slideIndex > x.length) {slideIndex = 1}
+                x[slideIndex - 1].classList.add("active-slide");
+                setTimeout(carousel, 2500); // Change image every 2.5 seconds with smooth animation
+            }
+        }
+        // Start slideshow when page loads
+        document.addEventListener("DOMContentLoaded", function() {
+            carousel();
+        });
+
+        function calculateCustomSubsidy() {
+            const billInput = document.getElementById('userBillInput').value;
+            const resBox = document.getElementById('subsidyResult');
+            const titleEl = document.getElementById('calcOutputTitle');
+            const descEl = document.getElementById('calcOutputDesc');
+
+            if(!billInput || billInput <= 0) {
+                alert('Please enter a valid monthly electricity bill amount.');
+                return;
+            }
+
+            resBox.classList.remove('hidden');
+
+            let calculatedKw = Math.ceil(billInput / 1000);
+            let finalKw = calculatedKw < 3 ? 3 : calculatedKw;
+            let estimatedSubsidy = finalKw === 3 ? "₹78,000" : "₹78,000+ (Max Subsidy Cap)";
+
+            titleEl.innerHTML = `Recommended System: ${finalKw} kW Rooftop Solar`;
+            descEl.innerHTML = `Based on your bill of ₹${billInput} (approx 1000₹ = 1kW ratio, with minimum 3kW policy). Estimated Government Subsidy: <strong>${estimatedSubsidy}</strong>.`;
+        }
+
+        function sendToWhatsApp(e) {
+            e.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const bill = document.getElementById('clientBill').value;
+            const msg = document.getElementById('clientMessage').value;
+
+            const text = `Hello Ram Baan Solar Solutions,%0A%0A*New Solar Inquiry*%0A*Name:* ${encodeURIComponent(name)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Monthly Bill:* ${encodeURIComponent(bill)}%0A*Message:* ${encodeURIComponent(msg)}`;
+            
+            window.open(`https://wa.me/918058073995?text=${text}`, '_blank');
+        }
+
+        function submitComplaint(e) {
+            e.preventDefault();
+            const name = document.getElementById('compName').value;
+            const phone = document.getElementById('compPhone').value;
+            const invoice = document.getElementById('compInvoice').value || 'N/A';
+            const issue = document.getElementById('compIssue').value;
+
+            const subject = encodeURIComponent(`New Complaint from ${name} - ${phone}`);
+            const body = encodeURIComponent(`Customer Name: ${name}\nPhone Number: ${phone}\nInvoice/ID: ${invoice}\n\nIssue Details:\n${issue}`);
+            
+            window.location.href = `mailto:info@rambaansolar.com?subject=${subject}&body=${body}`;
+        }
+    </script>
+</body>
+</html>
