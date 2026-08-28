@@ -511,19 +511,11 @@
 <script>
 
 const complaintForm = document.getElementById("complaintForm");
-
-const complaintMessage =
-    document.getElementById("complaintMessage");
-
-const complaintSubmitBtn =
-    document.getElementById("complaintSubmitBtn");
+const complaintMessage = document.getElementById("complaintMessage");
+const complaintSubmitBtn = document.getElementById("complaintSubmitBtn");
 
 
-// --------------------------------------------------
-// IMPORTANT:
 // PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
-// --------------------------------------------------
-
 const googleScriptURL =
     "https://script.google.com/macros/s/AKfycbw_Ng_JaKT5hZdgxqOCYXgZ7-3qzVZfqrkQPzte1uMTCOLmW4qQIvoTMKJtB4IBDai7/exec";
 
@@ -540,25 +532,39 @@ complaintForm.addEventListener("submit", async function(e) {
     complaintMessage.textContent = "";
 
 
-    const formData = new FormData(complaintForm);
+    // Get form values
+    const name = document.getElementById("compName").value;
+    const phone = document.getElementById("compPhone").value;
+    const invoice = document.getElementById("compInvoice").value;
+    const issue = document.getElementById("compIssue").value;
+
+
+    // -----------------------------------------
+    // SEND TO GOOGLE SHEETS
+    // -----------------------------------------
+
+    const sheetData = new URLSearchParams();
+
+    sheetData.append("name", name);
+    sheetData.append("phone", phone);
+    sheetData.append("invoice", invoice);
+    sheetData.append("issue", issue);
 
 
     try {
 
-        // --------------------------------------------
-        // 1. SEND DATA TO GOOGLE SHEETS
-        // --------------------------------------------
-
         await fetch(googleScriptURL, {
             method: "POST",
-            body: formData,
+            body: sheetData,
             mode: "no-cors"
         });
 
 
-        // --------------------------------------------
-        // 2. SEND DATA TO FORMSPREE
-        // --------------------------------------------
+        // -----------------------------------------
+        // SEND TO FORMSPREE
+        // -----------------------------------------
+
+        const formData = new FormData(complaintForm);
 
         const formspreeResponse = await fetch(
             complaintForm.action,
@@ -572,21 +578,21 @@ complaintForm.addEventListener("submit", async function(e) {
         );
 
 
-        if (formspreeResponse.ok) {
-
-            complaintMessage.textContent =
-                "Complaint submitted successfully! Our support team will contact you soon.";
-
-            complaintMessage.className =
-                "text-center font-semibold text-sm mt-3 text-green-600";
-
-            complaintForm.reset();
-
-        } else {
-
-            throw new Error("Formspree submission failed.");
-
+        if (!formspreeResponse.ok) {
+            throw new Error("Formspree failed");
         }
+
+
+        // SUCCESS
+
+        complaintMessage.textContent =
+            "Complaint submitted successfully! Our support team will contact you soon.";
+
+        complaintMessage.className =
+            "text-center font-semibold text-sm mt-3 text-green-600";
+
+
+        complaintForm.reset();
 
 
     } catch (error) {
@@ -598,7 +604,6 @@ complaintForm.addEventListener("submit", async function(e) {
 
         complaintMessage.className =
             "text-center font-semibold text-sm mt-3 text-red-600";
-
     }
 
 
