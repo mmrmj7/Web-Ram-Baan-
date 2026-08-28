@@ -381,47 +381,235 @@
         </div>
     </section>
 
-    <!-- Complaint Registration Section -->
-    <section id="complaint" class="py-20 bg-slate-100 border-t border-slate-200">
+   <!-- Complaint Registration Section -->
+<section id="complaint" class="py-20 bg-slate-100 border-t border-slate-200">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+
         <div class="bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-red-100">
+
             <div class="text-center mb-8">
-                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Support Desk</span>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">Register a Complaint / Issue</h2>
-                <p class="text-slate-600 text-sm mt-1">Facing any issue with your system or service? Fill out this form and it will be emailed directly to our support team.</p>
+                <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
+                    Support Desk
+                </span>
+
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-2">
+                    Register a Complaint / Issue
+                </h2>
+
+                <p class="text-slate-600 text-sm mt-1">
+                    Facing any issue with your system or service? Fill out this form and it will be emailed directly to our support team.
+                </p>
             </div>
 
-            <form action="https://formspree.io/f/xdenoanr" method="POST" class="space-y-4">
 
-                <input type="hidden" name="_subject" value="New Complaint Registration">
+            <!-- COMPLAINT FORM -->
+            <form
+                id="complaintForm"
+                action="https://formspree.io/f/xdenoanr"
+                method="POST"
+                class="space-y-4">
 
+                <!-- Formspree Email Subject -->
+                <input
+                    type="hidden"
+                    name="_subject"
+                    value="New Complaint Registration">
+
+
+                <!-- NAME -->
                 <div>
-                    <label class="block text-sm font-semibold text-slate-700 mb-1">Your Name</label>
-                    <input type="text" id="compName" name="name" required placeholder="Enter your full name" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">
+                        Your Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="compName"
+                        name="name"
+                        required
+                        placeholder="Enter your full name"
+                        class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
                 </div>
 
+
+                <!-- PHONE + INVOICE -->
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                        <label class="block text-sm font-semibold text-slate-700 mb-1">Phone Number</label>
-                        <input type="tel" id="compPhone" name="phone" required placeholder="Enter mobile number" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
-                    </div>
 
                     <div>
-                        <label class="block text-sm font-semibold text-slate-700 mb-1">Installation ID / Invoice No (Optional)</label>
-                        <input type="text" id="compInvoice" name="invoice" placeholder="e.g. RBS-1024" class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="compPhone"
+                            name="phone"
+                            required
+                            placeholder="Enter mobile number"
+                            class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
                     </div>
+
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-1">
+                            Installation ID / Invoice No (Optional)
+                        </label>
+
+                        <input
+                            type="text"
+                            id="compInvoice"
+                            name="invoice"
+                            placeholder="e.g. RBS-1024"
+                            class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500">
+                    </div>
+
                 </div>
 
+
+                <!-- ISSUE -->
                 <div>
-                    <label class="block text-sm font-semibold text-slate-700 mb-1">Describe Your Issue</label>
-                    <textarea id="compIssue" name="issue" rows="4" required placeholder="Describe inverter error, panel issue or maintenance need..." class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500"></textarea>
+                    <label class="block text-sm font-semibold text-slate-700 mb-1">
+                        Describe Your Issue
+                    </label>
+
+                    <textarea
+                        id="compIssue"
+                        name="issue"
+                        rows="4"
+                        required
+                        placeholder="Describe inverter error, panel issue or maintenance need..."
+                        class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:border-red-500"></textarea>
                 </div>
 
-                <button type="submit" class="w-full bg-amber-600 hover:bg-red-700 text-white font-bold py-3.5 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-envelope-open-text"></i> Submit Complaint
+
+                <!-- SUBMIT BUTTON -->
+                <button
+                    type="submit"
+                    id="complaintSubmitBtn"
+                    class="w-full bg-amber-600 hover:bg-red-700 text-white font-bold py-3.5 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
+
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    Submit Complaint
+
                 </button>
 
+
+                <!-- SUCCESS / ERROR MESSAGE -->
+                <p
+                    id="complaintMessage"
+                    class="text-center font-semibold text-sm mt-3">
+                </p>
+
             </form>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- GOOGLE SHEETS + FORMSPREE -->
+<script>
+
+const complaintForm = document.getElementById("complaintForm");
+
+const complaintMessage =
+    document.getElementById("complaintMessage");
+
+const complaintSubmitBtn =
+    document.getElementById("complaintSubmitBtn");
+
+
+// --------------------------------------------------
+// IMPORTANT:
+// PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
+// --------------------------------------------------
+
+const googleScriptURL =
+    "https://script.google.com/macros/s/AKfycbw_Ng_JaKT5hZdgxqOCYXgZ7-3qzVZfqrkQPzte1uMTCOLmW4qQIvoTMKJtB4IBDai7/exec";
+
+
+complaintForm.addEventListener("submit", async function(e) {
+
+    e.preventDefault();
+
+    complaintSubmitBtn.disabled = true;
+
+    complaintSubmitBtn.innerHTML =
+        '<i class="fa-solid fa-spinner fa-spin"></i> Submitting...';
+
+    complaintMessage.textContent = "";
+
+
+    const formData = new FormData(complaintForm);
+
+
+    try {
+
+        // --------------------------------------------
+        // 1. SEND DATA TO GOOGLE SHEETS
+        // --------------------------------------------
+
+        await fetch(googleScriptURL, {
+            method: "POST",
+            body: formData,
+            mode: "no-cors"
+        });
+
+
+        // --------------------------------------------
+        // 2. SEND DATA TO FORMSPREE
+        // --------------------------------------------
+
+        const formspreeResponse = await fetch(
+            complaintForm.action,
+            {
+                method: "POST",
+                body: formData,
+                headers: {
+                    "Accept": "application/json"
+                }
+            }
+        );
+
+
+        if (formspreeResponse.ok) {
+
+            complaintMessage.textContent =
+                "Complaint submitted successfully! Our support team will contact you soon.";
+
+            complaintMessage.className =
+                "text-center font-semibold text-sm mt-3 text-green-600";
+
+            complaintForm.reset();
+
+        } else {
+
+            throw new Error("Formspree submission failed.");
+
+        }
+
+
+    } catch (error) {
+
+        console.error(error);
+
+        complaintMessage.textContent =
+            "Something went wrong. Please try again.";
+
+        complaintMessage.className =
+            "text-center font-semibold text-sm mt-3 text-red-600";
+
+    }
+
+
+    complaintSubmitBtn.disabled = false;
+
+    complaintSubmitBtn.innerHTML =
+        '<i class="fa-solid fa-envelope-open-text"></i> Submit Complaint';
+
+});
+
+</script>
         </div>
     </div>
 </section>
